@@ -1,5 +1,10 @@
 # 🚂 Rails49
 
+> The code moved to the folder
+> [`occupancy/`](https://github.com/rails49/rails49/tree/main/occupancy) of
+> `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here.
+
 Computer vision suite for model railroaders to detect track occupancy using deep neural networks.
 
 ---
